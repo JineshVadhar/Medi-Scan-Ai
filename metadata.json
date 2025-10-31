@@ -1,0 +1,6 @@
+
+{
+  "name": "MediScan AI",
+  "description": "An AI-powered health assistant. Features include medicine identification from images, a symptom checker, first-aid guidance, and persistent medication reminders with notifications.",
+  "requestFramePermissions": []
+}
